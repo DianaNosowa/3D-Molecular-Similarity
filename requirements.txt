@@ -1,0 +1,10 @@
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.17.1
+rdkit==2025.09.1
+pytest==9.0.3
+
+#xtb==6.7.1 
+# Note: do not use conda to install xTB 
+# Use git clone instead: https://github.com/grimme-lab/xtb.git
+# commit: 6d44803

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "similarity"
+version = "0.0.1"
+description = "Pipeline for 3D Molecular similarity assessment based on molecular charge density surfaces"
+license = {file = "LICENSE"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=2.3",
+  "pandas>=2.3",
+  "scipy>=1.17",
+  "rdkit>=2025.09"
+]
+
+[project.scripts]
+similarity-compare = "similarity.cli.compare:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+markers = [
+  "slow: longer-running alignment regression tests",
+]
